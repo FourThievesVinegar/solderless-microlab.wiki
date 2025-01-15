@@ -1,3 +1,26 @@
+## Reagent Addition
+
+### Must have
+
+- Timed addition of liquids from one addition flask to the reaction vessel.
+- Possibility to add the liquids at a specified rate.
+
+### Nice to have
+- Timed addition of liquids from two or three addition flasks.
+- Possibility to add solids at a specified time and rate.
+
+## Temperature Control
+
+### Must have
+
+- Heating up to 120 °C.
+- Possibility to add an ice bath around the reaction vessel for cooling.
+
+### Nice to have
+
+- Heating up to 200+ °C
+- A cooling system, that can cool the vessel down to -80 °C.
+- Heating and cooling of the addition flasks.
 
 ## Stirring
 
