@@ -20,6 +20,6 @@ The image above shows the planned features for each MicroLab release up to the "
 
 There are several sets of requirements for the MicroLab:
 
-- Chemistry requirements - What a chemist will want from the machine. These are the big-picture requirements that relate to the chemistry it will ultimately support.
-- Software requirements - Priorities for UX, software reliability, i18n, and other software priorities.
-- Hardware requirements - Priorities for hardware design, printed part design, and BOMs.
+- [Chemistry requirements](https://github.com/FourThievesVinegar/solderless-microlab/wiki/Chemistry-Requirements) - What a chemist will want from the machine. These are the big-picture requirements that relate to the chemistry it will ultimately support.
+- [Software requirements](https://github.com/FourThievesVinegar/solderless-microlab/wiki/Software-Requirements) - Priorities for UX, software reliability, i18n, and other software priorities.
+- [Hardware requirements](https://github.com/FourThievesVinegar/solderless-microlab/wiki/Hardware-Requirements) - Priorities for hardware design, printed part design, and BOMs.
