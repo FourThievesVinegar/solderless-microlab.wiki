@@ -2,8 +2,8 @@
 
 ### Must have
 
-- Timed addition of liquids from one addition flask to the reaction vessel.
-- Possibility to add the liquids at a specified rate.
+- Timed addition of liquids from one addition flask to the reaction vessel. ✅
+- Possibility to add the liquids at a specified rate. ✅
 
 ### Nice to have
 - Timed addition of liquids from two or three addition flasks.
@@ -14,19 +14,20 @@
 ### Must have
 
 - Heating up to 120 °C.
-- Possibility to add an ice bath around the reaction vessel for cooling.
+- Possibility to add an ice bath around the reaction vessel for cooling.✅
 
 ### Nice to have
 
 - Heating up to 200+ °C
 - A cooling system, that can cool the vessel down to -80 °C.
+  - Less ambitious: cool the vessel down to -15 °C.
 - Heating and cooling of the addition flasks.
 
 ## Stirring
 
 ### Must have
 
-- A system that effectively stirs the contents of the vessel.
+- A system that effectively stirs the contents of the vessel.✅
 
 ### Nice to have
 
@@ -45,7 +46,7 @@
 - Possibility to control the atmosphere in the addition flasks.
 
 ### Further comment on the atmosphere control:
-- If we could have an airtight system, that could keep a vacuum, we could also use that together with heating to evaporate solvents straight from the reaction vessel. Which would be super nice
+- If we could have an airtight system, that could keep a vacuum, we could also use that together with heating to evaporate solvents straight from the reaction vessel. Which would be super nice.
 
 ## Resistances
 
