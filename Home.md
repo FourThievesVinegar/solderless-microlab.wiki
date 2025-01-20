@@ -32,6 +32,8 @@ A complete recipe will entail the following:
 
 - README
   - Overview of the API, its applications, and its synthesis
+  - Required MicroLab features and tolerances (temperatures and solvents!)
+  - Contraindications, compounding overview, tips, tricks, and other details
 - Research
   - Literature related to the API's clinical applications
   - Literature related to the API's synthesis
