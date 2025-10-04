@@ -6,15 +6,15 @@ The MicroLab is a DIY controlled lab reactor (CLR) that you can build with 3d pr
 
 ## Current Status
 
-As of [release v0.6.0 in late 2024](https://fourthievesvinegar.org/2024/11/18/whats-next-for-the-microlab/), the MicroLab's base features are complete. This means it can stir, maintain temperature, and add reagents at appropriate times according to a pre-programmed recipe file. While this does allow some chemistry and functional testing to be performed, there are additional features and testing necessary before it has full parity with commercial CLRs.
+As of release v1.0, the MicroLab's base features are complete. This means it can stir, maintain temperature, and add reagents at appropriate times according to a pre-programmed recipe file.
 
 A major goal of this wiki is to provide details on planned features so that (1) replicators can easily see what's possible with the current version and (2) hardware and software developers can easily find the next priorities to work on.
 
 ## Roadmap
 
-![MicroLab roadmap of major features for the next 2 versions. v0.6.1: Open source reagent pumps, Hardened reactor, Simplified heating module, Auxiliary software basic features complete, Hello World recipes complete. v0.6.2: Finalized Printed Parts, Multilingual user interface, International BOMs, Printable / DIY alternatives for all scarce parts, Atmosphere control. v1.0: Raspberry Pi optional, Recipe repo launched, Auxiliary software suite complete and integrated, Optimized off-the-shelf parts list.](https://fourthievesvinegar.org/wp-content/uploads/2024/11/microlab-roadmap.jpg)
+![MicroLab roadmap of major features for the next 2 versions. V 1.1: “Hello World” recipes complete, Open source reagent pumps, International BOMs, Printable / DIY alternatives for all scarce parts, Atmosphere control. v1.2: Raspberry Pi optional, Recipe repo launched, Auxiliary software suite complete and integrated, Optimized off-the-shelf parts list.](https://fourthievesvinegar.org/wp-content/uploads/2025/10/microlab-roadmap.png)
 
-The image above shows the planned features for each MicroLab release up to the "final" version 1.0. There are no timelines as this is a volunteer project - it moves when contributors move it. More details about the features in the roadmap can be found in the requirements pages below.
+The image above shows the planned features for each MicroLab release up to version 1.2. There are no timelines as this is a volunteer project - it moves when contributors move it. More details about the features in the roadmap can be found in the requirements pages below.
 
 ## MicroLab Requirements
 
@@ -26,7 +26,7 @@ There are several sets of requirements for the MicroLab:
 
 ## Recipe Requirements
 
-This section is preliminary. As of January 2025, there are no completed and published MicroLab recipes for synthesizing active pharmaceutical ingredients. Metformin and Sofosbuvir have been successfully replicated in our labs and draft recipes exist, but we have not yet published instructions for general production in the MicroLab. We are also conducting materials testing to ensure that the MicroLab parts (especially the Rector Core) have the appropriate chemical and thermal properties to handle long reactions like these.
+This section is preliminary. As of October 2025, there are [a handful of published MicroLab recipes in development](https://wiki.fourthievesvinegar.org/wiki/index.php?title=MicroLab_Recipes) for synthesizing active pharmaceutical ingredients. Metformin and Sofosbuvir have been successfully replicated in our labs and draft recipes for the MicroLab exist. We are currently testing them for purity and reliability. We are also conducting materials testing to ensure that the MicroLab parts (especially the Rector Core) have the appropriate chemical and thermal properties to handle long reactions like these.
 
 A complete recipe will entail the following:
 
@@ -50,6 +50,6 @@ A complete recipe will entail the following:
 
 ## Auxiliary Software Requirements
 
-In addition to the MicroLab itself and its recipes, we also have a suite of auxiliary software. As of January 2025, this software can be used to plan chemical reactions (through ChemHacktica) and create MicroLab recipe files (through the recipe press). The long-term goals include better integration between these applications and an improved user experience for cataloging research, reaction pathways, and MicroLab recipes.
+In addition to the MicroLab itself and its recipes, we also have a suite of auxiliary software. As of October 2025, this software can be used to plan chemical reactions (through ChemHacktica) and create MicroLab recipe files (through the recipe press). The long-term goals include better integration between these applications and an improved user experience for cataloging research, reaction pathways, and MicroLab recipes.
 
 - TODO: more details here
